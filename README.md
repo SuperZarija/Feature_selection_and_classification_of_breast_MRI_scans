@@ -48,7 +48,7 @@ Classification of breast DCE-MRI regions as **lesion vs. healthy tissue** using 
 *The dataset is not included. Download it from The Cancer Imaging Archive (link above).*
 
 ## Technologies
-Python 路 PyRadiomics 路 pydicom 路 scikit-image 路 Pandas 路 NumPy 路 scikit-learn 路 Apache Spark (PySpark MLlib) 路 matplotlib
+Python, PyRadiomics, pydicom, scikit-image, Pandas, NumPy, scikit-learn, Apache Spark (PySpark MLlib), matplotlib
 
 ## Reference
-Saha, A. et al. (2018). *A machine learning approach to radiogenomics of breast cancer: a study of 922 subjects and 529 DCE-MRI features.* British Journal of Cancer, 119(4), 508鈥?16.
+Saha, A. et al. (2018). *A machine learning approach to radiogenomics of breast cancer: a study of 922 subjects and 529 DCE-MRI features.* British Journal of Cancer, 119(4), 508-516.
