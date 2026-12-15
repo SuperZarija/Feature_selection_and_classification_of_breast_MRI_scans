@@ -2,7 +2,7 @@
 
 Classification of breast DCE-MRI regions as **lesion vs. healthy tissue** using radiomics features. The project covers feature extraction with PyRadiomics, feature selection and classification with scikit-learn and Apache Spark (PySpark MLlib), and asks which MRI series carries the most diagnostic information.
 
-**Team project:** Aleksandra Zarija, Teodora Jezdimirovi膰 路 Big Data Analytics course, Faculty of Technical Sciences, University of Novi Sad
+**Team project:** Aleksandra Zarija, Teodora Jezdimirovic (Big Data Analytics course, Faculty of Technical Sciences, University of Novi Sad)
 
 ## Dataset
 [Duke Breast Cancer MRI](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70226903) (The Cancer Imaging Archive): dynamic contrast-enhanced breast MRI of **922 patients** from a single institution, with lesion bounding-box annotations.
