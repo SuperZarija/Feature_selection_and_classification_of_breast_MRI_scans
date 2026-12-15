@@ -2,7 +2,7 @@
 
 Classification of breast DCE-MRI regions as **lesion vs. healthy tissue** using radiomics features. The project covers feature extraction with PyRadiomics, feature selection and classification with scikit-learn and Apache Spark (PySpark MLlib), and asks which MRI series carries the most diagnostic information.
 
-**Team project:** Aleksandra Zarija, Teodora Jezdimirović (Big Data Analytics course, Faculty of Technical Sciences, University of Novi Sad)
+**Team project:** Aleksandra Zarija, Teodora Jezdimirović · Big Data Analytics course, Faculty of Technical Sciences, University of Novi Sad
 
 ## Dataset
 [Duke Breast Cancer MRI](https://wiki.cancerimagingarchive.net/pages/viewpage.action?pageId=70226903) (The Cancer Imaging Archive): dynamic contrast-enhanced breast MRI of **922 patients** from a single institution, with lesion bounding-box annotations.
@@ -48,7 +48,7 @@ Classification of breast DCE-MRI regions as **lesion vs. healthy tissue** using 
 *The dataset is not included. Download it from The Cancer Imaging Archive (link above).*
 
 ## Technologies
-Python, PyRadiomics, pydicom, scikit-image, Pandas, NumPy, scikit-learn, Apache Spark (PySpark MLlib), matplotlib
+Python · PyRadiomics · pydicom · scikit-image · Pandas · NumPy · scikit-learn · Apache Spark (PySpark MLlib) · matplotlib
 
 ## Reference
 Saha, A. et al. (2018). *A machine learning approach to radiogenomics of breast cancer: a study of 922 subjects and 529 DCE-MRI features.* British Journal of Cancer, 119(4), 508-516.
